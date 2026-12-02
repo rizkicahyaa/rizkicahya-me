@@ -188,7 +188,7 @@ export default function Hero() {
                 {/* Info below photo */}
                 <div className="mt-5 text-center space-y-1">
                     <p className="text-base font-semibold text-zinc-200" style={{ fontFamily: "Consolas, 'Courier New', monospace" }}>
-                        Rizki Cahya
+                        Rizki Cahya Ramdani
                     </p>
                     <p className="text-sm text-zinc-500" style={{ fontFamily: "Consolas, 'Courier New', monospace" }}>
                         Full-stack Developer | Graphic Designer | UI/UX Designer
@@ -197,8 +197,8 @@ export default function Hero() {
                         <Link href="/projects" className="flex items-center justify-center h-9 px-5 rounded-full bg-purple-600 text-white text-sm font-medium hover:bg-purple-500 transition-colors shadow-md shadow-purple-900/40">
                             View work
                         </Link>
-                        <Link href="/contact" className="flex items-center justify-center h-9 px-5 rounded-full bg-zinc-900 text-white text-sm font-medium hover:bg-zinc-800 transition-colors gap-1.5 border border-zinc-700">
-                            Contact
+                        <Link href="https://drive.google.com/file/d/1pdhi_kZdXGVBTKXHSHPJib_XTh6922ZO/view?usp=sharing" target="_blank" className="flex items-center justify-center h-9 px-5 rounded-full bg-zinc-900 text-white text-sm font-medium hover:bg-zinc-800 transition-colors gap-1.5 border border-zinc-700">
+                            CV
                             <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                     </div>
