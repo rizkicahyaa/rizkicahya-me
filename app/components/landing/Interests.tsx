@@ -58,6 +58,30 @@ const animeList: InterestItem[] = [
         category: "Anime",
         genre: "Drama, School, Superpower",
     },
+    {
+        title: "Sword Art Online",
+        image: "/images/interests/sao.jpg",
+        category: "Anime",
+        genre: "Adventure, Fantasy, Game, Romance",
+    },
+    {
+        title: "K-On!",
+        image: "/images/interests/k-on.jpg",
+        category: "Anime",
+        genre: "Comedy, Music, School, Slice Of Life",
+    },
+    {
+        title: "Kimi no Nawa",
+        image: "/images/interests/your-name.png",
+        category: "Movie / Anime",
+        genre: "Drama, Romance, Supernatural",
+    },
+    {
+        title: "Tenki no Ko",
+        image: "/images/interests/tenki-no-ko.jpg",
+        category: "Movie / Anime",
+        genre: "Drama, Romance, Supernatural",
+    },
 ];
 
 const gamesList: InterestItem[] = [
