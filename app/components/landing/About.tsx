@@ -100,7 +100,7 @@ export default function About() {
 
                 {/* Profile Image */}
                 <div className="w-full md:w-1/3 flex items-center justify-center">
-                    <Image src="/profile.jpg" alt="Rizki Cahya Ramdani" width={280} height={280} className="rounded-2xl object-cover" priority />
+                    <Image src="/profile-2.jpeg" alt="Rizki Cahya Ramdani" width={280} height={280} className="rounded-2xl object-cover" priority />
                 </div>
             </div>
 
